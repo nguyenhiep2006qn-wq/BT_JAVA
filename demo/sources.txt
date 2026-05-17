@@ -1,0 +1,11 @@
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Main.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Core\CppRunner.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Core\Judge.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Core\RunResult.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Model\JudgeResult.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Model\Problem.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Model\TestCase.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Service\GroqService.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Service\OCRService.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\Service\ProblemSplitter.java
+C:\Users\ADMIN\Documents\VCS\java\test\BT_JAVA\demo\src\main\java\View\MainUI.java
